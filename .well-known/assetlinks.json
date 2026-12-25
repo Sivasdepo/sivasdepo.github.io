@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.sivasdepo.twa",
+    "sha256_cert_fingerprints": ["4C:CA:C3:6D:7B:2E:24:04:96:FC:95:E8:C6:76:78:97:4C:98:91:CC:7B:F0:BF:AC:C1:C9:91:0C:BB:36:D2:53"]
+  }
+}]
